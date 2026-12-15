@@ -48,6 +48,7 @@
 | [1406-stone-game-iii](https://github.com/rakeshpariki22-oss/DSA---Practice/tree/master/1406-stone-game-iii) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/rakeshpariki22-oss/DSA---Practice/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/rakeshpariki22-oss/DSA---Practice/tree/master/1979-find-greatest-common-divisor-of-array) |
+| [1992-find-all-groups-of-farmland](https://github.com/rakeshpariki22-oss/DSA---Practice/tree/master/1992-find-all-groups-of-farmland) |
 | [2029-stone-game-ix](https://github.com/rakeshpariki22-oss/DSA---Practice/tree/master/2029-stone-game-ix) |
 | [2213-longest-substring-of-one-repeating-character](https://github.com/rakeshpariki22-oss/DSA---Practice/tree/master/2213-longest-substring-of-one-repeating-character) |
 | [2812-find-the-safest-path-in-a-grid](https://github.com/rakeshpariki22-oss/DSA---Practice/tree/master/2812-find-the-safest-path-in-a-grid) |
@@ -73,6 +74,7 @@
 ## Breadth-First Search
 |  |
 | ------- |
+| [1992-find-all-groups-of-farmland](https://github.com/rakeshpariki22-oss/DSA---Practice/tree/master/1992-find-all-groups-of-farmland) |
 | [2492-minimum-score-of-a-path-between-two-cities](https://github.com/rakeshpariki22-oss/DSA---Practice/tree/master/2492-minimum-score-of-a-path-between-two-cities) |
 | [2685-count-the-number-of-complete-components](https://github.com/rakeshpariki22-oss/DSA---Practice/tree/master/2685-count-the-number-of-complete-components) |
 | [2812-find-the-safest-path-in-a-grid](https://github.com/rakeshpariki22-oss/DSA---Practice/tree/master/2812-find-the-safest-path-in-a-grid) |
@@ -96,6 +98,7 @@
 | ------- |
 | [1260-shift-2d-grid](https://github.com/rakeshpariki22-oss/DSA---Practice/tree/master/1260-shift-2d-grid) |
 | [1301-number-of-paths-with-max-score](https://github.com/rakeshpariki22-oss/DSA---Practice/tree/master/1301-number-of-paths-with-max-score) |
+| [1992-find-all-groups-of-farmland](https://github.com/rakeshpariki22-oss/DSA---Practice/tree/master/1992-find-all-groups-of-farmland) |
 | [2812-find-the-safest-path-in-a-grid](https://github.com/rakeshpariki22-oss/DSA---Practice/tree/master/2812-find-the-safest-path-in-a-grid) |
 | [3286-find-a-safe-walk-through-a-grid](https://github.com/rakeshpariki22-oss/DSA---Practice/tree/master/3286-find-a-safe-walk-through-a-grid) |
 ## Graph Theory
@@ -114,6 +117,7 @@
 ## Depth-First Search
 |  |
 | ------- |
+| [1992-find-all-groups-of-farmland](https://github.com/rakeshpariki22-oss/DSA---Practice/tree/master/1992-find-all-groups-of-farmland) |
 | [2492-minimum-score-of-a-path-between-two-cities](https://github.com/rakeshpariki22-oss/DSA---Practice/tree/master/2492-minimum-score-of-a-path-between-two-cities) |
 | [2685-count-the-number-of-complete-components](https://github.com/rakeshpariki22-oss/DSA---Practice/tree/master/2685-count-the-number-of-complete-components) |
 | [3310-remove-methods-from-project](https://github.com/rakeshpariki22-oss/DSA---Practice/tree/master/3310-remove-methods-from-project) |
